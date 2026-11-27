@@ -25,3 +25,11 @@ media, user avatars, and widget-based interaction buttons, and ran terminal comm
 update my repository. Once everything was configured, the newsfeed screen displayed posts, images, and action bars cleanly on 
 the emulator. This activity gave me a much better grasp of modular UI development in Flutter and showed me the importance of 
 organizing assets and version control workflows properly.
+
+Laboratory Lab Activity 2: discussion
+
+In this activity, I learned to build a responsive social media newsfeed and notification interface 
+in Flutter using custom widgets and flutter_screenutil. Along the way, I worked through challenges with 
+asset paths in pubspec.yaml, Git branch management, and difficult yellow-stripe pixel overflow errors below the notification layout. 
+By properly constraining widgets, syncing my repository, and modularizing 
+UI components like NewsFeedCard, the app ultimately rendered posts, images, and notifications cleanly on the emulator.
