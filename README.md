@@ -33,3 +33,13 @@ in Flutter using custom widgets and flutter_screenutil. Along the way, I worked 
 asset paths in pubspec.yaml, Git branch management, and difficult yellow-stripe pixel overflow errors below the notification layout. 
 By properly constraining widgets, syncing my repository, and modularizing 
 UI components like NewsFeedCard, the app ultimately rendered posts, images, and notifications cleanly on the emulator.
+
+Laboratory Lab Activity 3: discussion
+
+ In this activity, I learned to build a profile screen and a notification list in Flutter using TabBar, GridView, 
+ and custom widgets like CustomInformation, together with flutter_screenutil for responsive sizing. Along the way, 
+ I worked through challenges with a black emulator screen caused by the Impeller rendering backend, "Unable to load asset" errors from wrong file paths and a stale build, 
+ and images that failed to load because I used a Bing search link instead of a direct image URL. By declaring assets properly 
+ in pubspec.yaml, doing a full restart instead of relying on hot reload, and mixing Image.asset, Image.network, and NetworkImage
+ with profile photo URLs, the app ultimately displayed the profile header, the Posts, About, and Photos tabs, and the notification list with avatars
+ cleanly on the emulator.
