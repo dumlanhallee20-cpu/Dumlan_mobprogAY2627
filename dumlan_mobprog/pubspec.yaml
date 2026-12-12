@@ -1,0 +1,53 @@
+name: dumlan_mobprog
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_screenutil: ^5.9.3
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/dagoc.png
+    - assets/images/jm.png
+    - assets/images/oo.png
+    - assets/images/chick.png
+    - assets/images/jwu.png
+    - assets/images/play.png
+    - assets/images/shoe.png
+    - assets/images/haliprofile.png
+    - assets/images/nu.png
+    - assets/images/dog.png
+    - assets/images/pewdipie.png
+    - assets/images/ron.png
+    - assets/images/sagwan.png
+    - assets/images/dila.png
+    - assets/images/pgo.png
+    - assets/images/popo.png
+    - assets/images/coco.png
+    - assets/images/bubu.png
+    - assets/images/ashton.png
+    - assets/images/hey.png
+    - assets/images/girl.png
+    - assets/images/brown.png
+    - assets/images/pppp.png
+    - assets/images/kulot.png
+    - assets/images/qqq.png
+    - assets/images/alaman.png
+    - assets/images/kulot.png
+    fonts:
+    - family: Klavika
+      fonts:
+        - asset: assets/fonts/KlavikaBoldBold.otf
